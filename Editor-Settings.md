@@ -1,6 +1,6 @@
 # Configuring the fMath Editor
 
-The fMath editor generates LaTeX code, which it automatically encloses in special tags so that it can be typeset to mathematical notation:
+The fMath editor generates LaTeX code, which it automatically encloses in special tags so that it can be typeset* to mathematical notation:
 
 [![latex_tags.png](https://s6.postimg.cc/6lvk4kgtd/latex_tags.png)](https://postimg.cc/image/p1g11yuxp/)
 
