@@ -1,4 +1,4 @@
-# Editor Settings
+# Configuring the fMath Editor
 
 The wrapper package adds a new _fMath Editor_ settings tab to your forum admin pages:
 
