@@ -1,0 +1,1 @@
+Once installed, a style sheet (called 'popup.css') for the pop-up window is located in the /fMath folder. Only basic styling is provided and it is expected that you would style the editor for your own site.
